@@ -1,23 +1,41 @@
-function Header() {
-return <h1> This is header </h1>
+// function Header() {
+// return <h1> This is header </h1>
+// }
+
+// function Hero() {
+// return <h1> this is hero </h1>
+// }
+
+// function Footer() {
+// return <h1> This is footer </h1>
+// }
+
+// function App() {
+// return <div>
+// <Header/>
+// <Hero/>
+// <Footer/>
+
+// </div>
+
+// }
+
+// export default App;
+
+//----------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------
+
+function User(sonu){
+return <h1> my name is {sonu.name} </h1>
 }
 
-function Hero() {
-return <h1> this is hero </h1>
-}
-
-function Footer() {
-return <h1> This is footer </h1>
-}
-
-function App() {
+function App(){
 return <div>
-<Header/>
-<Hero/>
-<Footer/>
+<User name="Altaf" />
+<User name="Nishant" />
+<User name="Hamza" />
 
 </div>
-
 }
 
 export default App;
