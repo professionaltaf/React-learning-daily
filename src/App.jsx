@@ -1,11 +1,22 @@
-function Welcome() {
-return <h1> Altaf Raza Siddique </h1>
+function Header() {
+return <h1> This is header </h1>
+}
+
+function Hero() {
+return <h1> this is hero </h1>
+}
+
+function Footer() {
+return <h1> This is footer </h1>
 }
 
 function App() {
 return <div>
-         <Welcome/>
-     </div>
+<Header/>
+<Hero/>
+<Footer/>
+
+</div>
 
 }
 
