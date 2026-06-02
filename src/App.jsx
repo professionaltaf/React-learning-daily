@@ -25,16 +25,34 @@
 //----------------------------------------------------------------------------------
 //----------------------------------------------------------------------------------
 
-function User(sonu){
-return <h1> my name is {sonu.name} </h1>
+// function User(sonu){
+// return <h1> my name is {sonu.name} </h1>
+// }
+
+// function App(){
+// return <div>
+// <User name="Altaf" />
+// <User name="Nishant" />
+// <User name="Hamza" />
+
+// </div>
+// }
+
+// export default App;
+
+
+//----------------------------------------------------------------------------------
+//----------------------------------------------------------------------------------
+
+function Altaf(props){
+return <h1> my name is {props.name} </h1>
 }
 
 function App(){
 return <div>
-<User name="Altaf" />
-<User name="Nishant" />
-<User name="Hamza" />
-
+<Altaf name="sonu" />
+<Altaf name="Nishant" />
+<Altaf name="Hamza" />
 </div>
 }
 
