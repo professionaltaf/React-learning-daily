@@ -44,15 +44,29 @@
 //----------------------------------------------------------------------------------
 //----------------------------------------------------------------------------------
 
-function Altaf(props){
-return <h1> my name is {props.name} </h1>
-}
+// function Altaf(props){
+// return <h1> my name is {props.name} </h1>
+// }
 
-function App(){
+// function App(){
+// return <div>
+// <Altaf name="sonu" />
+// <Altaf name="Nishant" />
+// <Altaf name="Hamza" />
+// </div>
+// }
+
+// export default App;
+
+import {useState} from 'react';
+
+function App() {
+const [count, setCount] = useState(0);
+
 return <div>
-<Altaf name="sonu" />
-<Altaf name="Nishant" />
-<Altaf name="Hamza" />
+<h1> {count} </h1>
+<button onClick={()=> setCount(count+1)}> Increase + </button>
+
 </div>
 }
 
