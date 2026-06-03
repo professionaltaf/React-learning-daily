@@ -58,17 +58,42 @@
 
 // export default App;
 
+// import {useState} from 'react';
+
+// function App() {
+// const [count, setCount] = useState(0);
+
+// return <div className="text-center mt-20">
+// <h1 className="text-2xl font-bold mx-2"> {count} </h1>
+// <button className="bg-blue-500 text-white px-4 py-2 mx-2 rounded" onClick={()=> setCount(count+1)}> Increase + </button>
+// <button className="bg-red-500 text-white px-4 py-2 mx-2 rounded" onClick={()=> setCount(count-1)}> Decrease - </button>
+
+// </div>
+// }
+
+// export default App;
+
+
+
 import {useState} from 'react';
 
-function App() {
-const [count, setCount] = useState(0);
+function App(){
+const [name, setName] = useState('');
 
-return <div className="text-center mt-20">
-<h1 className="text-2xl font-bold mx-2"> {count} </h1>
-<button className="bg-blue-500 text-white px-4 py-2 mx-2 rounded" onClick={()=> setCount(count+1)}> Increase + </button>
-<button className="bg-red-500 text-white px-4 py-2 mx-2 rounded" onClick={()=> setCount(count-1)}> Decrease - </button>
+return <div>
+
+<input
+
+type='text'
+placeholder='Enter your name'
+onChange={(e)=> setName(e.target.value)}
+
+/>
+
+<h1> Hello {name} </h1>
 
 </div>
+
 }
 
 export default App;
