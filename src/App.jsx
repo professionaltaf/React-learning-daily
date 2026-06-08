@@ -75,25 +75,25 @@
 
 
 
-import {useState} from 'react';
+// import {useState} from 'react';
 
-function App(){
-const [name, setName] = useState('');
+// function App(){
+// const [name, setName] = useState('');
 
-return <div>
+// return <div>
 
-<input
+// <input
 
-type='text'
-placeholder='Enter your name'
-onChange={(e)=> setName(e.target.value)}
+// type='text'
+// placeholder='Enter your name'
+// onChange={(e)=> setName(e.target.value)}
 
-/>
+// />
 
-<h1> Hello {name} </h1>
+// <h1> Hello {name} </h1>
 
-</div>
+// </div>
 
-}
+// }
 
-export default App;
+// export default App;
